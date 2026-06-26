@@ -1,0 +1,21 @@
+# Environments
+.env
+venv/
+env/
+
+# Node
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs
+*.log
+server.log
+server_err.log
+
+# OS
+.DS_Store
